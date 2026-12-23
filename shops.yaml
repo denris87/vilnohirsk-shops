@@ -55,21 +55,6 @@ shops:
     address: "вул. Центральна, 22"
     photo: "https://github.com/denris87/vilnohirsk-shops/blob/main/photo_2026-03-31_18-33-23.jpg?raw=true"
 
-  
-  # --- ОГОЛОШЕННЯ 4 ---
-  - id: "shop-4"
-    category: "Магазин"
-    name: "М’ясний Центр"
-    instagram: ""
-    schedule: |
-      Пн - Сб: 09:00 - 20:00
-      Нд: 09:00 - 17:00
-      Перерва: 
-    contactless: false
-    phone: "0966538386"
-    address: "вул. Центральна 61-Б"
-    photo: "https://github.com/denris87/vilnohirsk-shops/blob/main/photo_2026-03-31_19-08-40.jpg?raw=true"
-
   # --- ОГОЛОШЕННЯ 5 ---
   - id: "shop-5"
     category: "Зоомагазин"
