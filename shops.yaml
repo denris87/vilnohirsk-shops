@@ -1,7 +1,7 @@
 shops:
 # --- ОГОЛОШЕННЯ 0 ---
   - id: "shop-0"
-    vip: true
+    vip: false
     category: "Ваша реклама тут всього 250 грн/місяць."
     name: "За подробицями пишіть у телеграм @vilnohirsk"
     instagram: ""
@@ -54,6 +54,20 @@ shops:
     phone: "0967757004"
     address: "вул. Центральна, 22"
     photo: "https://github.com/denris87/vilnohirsk-shops/blob/main/photo_2026-03-31_18-33-23.jpg?raw=true"
+
+  # --- ОГОЛОШЕННЯ 4 ---
+  - id: "shop-4"
+    vip: true
+    category: "Ломбард/Ювелір"
+    name: "Ламбард Національний"
+    instagram: "" 
+    schedule: |
+      Пн — Нд: 08:00 - 20:00
+      Перерва:
+    contactless: true
+    phone: "0988992188 (ломбард), 068 668 55 20 (ювелір)"
+    address: "вул. Центральна, 24"
+    photo: "https://github.com/denris87/vilnohirsk-shops/blob/main/photo_2026-12-23_18-00-55.jpg?raw=true"
 
   # --- ОГОЛОШЕННЯ 5 ---
   - id: "shop-5"
